@@ -1,0 +1,483 @@
+client_time_utc,server_time_utc,account,ticket_id,message,event_type,platform,app_version
+2026-12-03 07:52:08.394,2026-12-03 07:52:44.171,10000583971,,upd account info balance 10.48 leverage 1000 trade_enabled true,trade,m,6.18.0
+2026-12-03 07:52:08.393,2026-12-03 07:52:44.170,10000583971,28464301,delete order event #28464301 buy 0.01 lots EURUSD at 1.08202 tp: 0 sl: 0,trade,m,6.18.0
+2026-12-03 07:52:08.390,2026-12-03 07:52:44.167,10000583971,12946679,success close sell 0.01 lots EURUSD at 1.08202,trade,m,6.18.0
+2026-12-03 07:52:08.353,2026-12-03 07:52:44.130,10000583971,12946679,close event sell 0.01 lots EURUSD at 1.08202 by User,trade,m,6.18.0
+2026-12-03 07:52:07.730,2026-12-03 07:52:43.504,10000583971,12946679,close sell 0.01 lots EURUSD at 1.08202,trade,m,6.18.0
+2026-12-03 07:52:07.729,2026-12-03 07:52:43.503,10000583971,12946679,user clicks close sell 0.01 lots EURUSD at 1.08202,user_action,m,6.18.0
+2026-12-03 07:51:28.786,2026-12-03 07:52:04.569,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-03 07:51:28.275,2026-12-03 07:52:04.058,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-03 07:51:28.100,2026-12-03 07:52:03.310,10000583971,,success get account balance 10.14,service,m,6.18.0
+2026-12-03 07:51:28.100,2026-12-03 07:52:03.310,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-03 07:51:28.099,2026-12-03 07:52:03.309,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-03 07:51:27.978,2026-12-03 07:52:03.188,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-03 07:51:27.978,2026-12-03 07:52:03.188,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-03 07:51:27.978,2026-12-03 07:52:03.188,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-03 07:51:27.978,2026-12-03 07:52:03.188,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-03 07:51:27.782,2026-12-03 07:52:02.992,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-03 07:51:27.779,2026-12-03 07:52:02.989,10000583971,,"success get list of positions, positions retrieved: 1 (12946679)",service,m,6.18.0
+2026-12-03 07:51:27.690,2026-12-03 07:52:02.900,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-03 07:51:27.455,2026-12-03 07:52:02.665,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-03 07:51:27.455,2026-12-03 07:52:02.665,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-03 07:51:27.455,2026-12-03 07:52:02.665,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-03 07:51:27.455,2026-12-03 07:52:02.665,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-03 07:51:27.454,2026-12-03 07:52:02.664,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-03 07:51:27.454,2026-12-03 07:52:02.664,10000583971,,request list of orders,service,m,6.18.0
+2026-12-03 07:51:27.454,2026-12-03 07:52:02.664,10000583971,,request list of positions,service,m,6.18.0
+2026-12-03 07:51:27.454,2026-12-03 07:52:02.664,10000583971,,request account balance,service,m,6.18.0
+2026-12-03 07:51:27.453,2026-12-03 07:52:02.663,10000583971,,request account info,service,m,6.18.0
+2026-12-03 07:51:27.449,2026-12-03 07:52:02.659,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-03 07:42:08.200,2026-12-03 07:42:43.761,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-03 07:42:08.178,2026-12-03 07:42:43.739,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-03 07:42:07.671,2026-12-03 07:42:43.331,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-03 07:42:07.671,2026-12-03 07:42:43.331,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-03 07:42:07.671,2026-12-03 07:42:43.331,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-03 07:42:07.671,2026-12-03 07:42:43.331,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-03 07:42:07.670,2026-12-03 07:42:43.330,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-03 07:42:07.667,2026-12-03 07:42:43.327,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-03 07:42:07.657,2026-12-03 07:42:43.317,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-03 07:42:07.657,2026-12-03 07:42:43.317,10000583971,,success get account balance 10.14,service,m,6.18.0
+2026-12-03 07:42:07.372,2026-12-03 07:42:43.032,10000583971,,"success get list of positions, positions retrieved: 1 (12946679)",service,m,6.18.0
+2026-12-03 07:42:07.367,2026-12-03 07:42:43.027,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-03 07:42:07.155,2026-12-03 07:42:42.815,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-03 07:42:07.155,2026-12-03 07:42:42.815,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-03 07:42:07.155,2026-12-03 07:42:42.815,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-03 07:42:07.155,2026-12-03 07:42:42.815,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-03 07:42:07.154,2026-12-03 07:42:42.814,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-03 07:42:07.154,2026-12-03 07:42:42.814,10000583971,,request list of orders,service,m,6.18.0
+2026-12-03 07:42:07.154,2026-12-03 07:42:42.814,10000583971,,request list of positions,service,m,6.18.0
+2026-12-03 07:42:07.154,2026-12-03 07:42:42.814,10000583971,,request account balance,service,m,6.18.0
+2026-12-03 07:42:07.153,2026-12-03 07:42:42.813,10000583971,,request account info,service,m,6.18.0
+2026-12-03 07:42:07.147,2026-12-03 07:42:42.807,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-03 07:40:59.580,2026-12-03 07:41:35.243,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-03 07:40:59.344,2026-12-03 07:41:34.773,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-03 07:40:59.343,2026-12-03 07:41:34.772,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-03 07:40:59.343,2026-12-03 07:41:34.772,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-03 07:40:59.343,2026-12-03 07:41:34.772,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-03 07:40:59.342,2026-12-03 07:41:34.771,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-03 07:40:59.336,2026-12-03 07:41:35.138,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-03 07:40:58.858,2026-12-03 07:41:34.660,10000583971,,"success get list of positions, positions retrieved: 1 (12946679)",service,m,6.18.0
+2026-12-03 07:40:58.856,2026-12-03 07:41:34.658,10000583971,,success get account balance 10.14,service,m,6.18.0
+2026-12-03 07:40:58.856,2026-12-03 07:41:34.658,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-03 07:40:58.804,2026-12-03 07:41:34.606,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-03 07:40:58.795,2026-12-03 07:41:34.597,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-03 07:40:58.582,2026-12-03 07:41:34.384,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-03 07:40:58.582,2026-12-03 07:41:34.384,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-03 07:40:58.582,2026-12-03 07:41:34.384,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-03 07:40:58.582,2026-12-03 07:41:34.384,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-03 07:40:58.581,2026-12-03 07:41:34.383,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-03 07:40:58.581,2026-12-03 07:41:34.383,10000583971,,request list of orders,service,m,6.18.0
+2026-12-03 07:40:58.581,2026-12-03 07:41:34.383,10000583971,,request list of positions,service,m,6.18.0
+2026-12-03 07:40:58.580,2026-12-03 07:41:34.382,10000583971,,request account balance,service,m,6.18.0
+2026-12-03 07:40:58.580,2026-12-03 07:41:34.382,10000583971,,request account info,service,m,6.18.0
+2026-12-03 07:40:58.574,2026-12-03 07:41:34.376,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-03 07:37:40.063,2026-12-03 07:38:15.749,10000583971,,upd account info balance 10.14 leverage 1000 trade_enabled true,trade,m,6.18.0
+2026-12-03 07:37:40.062,2026-12-03 07:38:15.748,10000583971,28462697,delete order event #28462697 sell 0.01 lots EURUSD at 1.08236 tp: 0 sl: 1.08263,trade,m,6.18.0
+2026-12-03 07:37:40.055,2026-12-03 07:38:15.741,10000583971,12946679,success open sell 0.01 lots EURUSD at 1.08236 tp: 0 sl: 1.08263 deviation: 0,trade,m,6.18.0
+2026-12-03 07:37:40.004,2026-12-03 07:38:15.690,10000583971,12946679,open event #12946679 sell 0.01 lots EURUSD at 1.08244 tp: 0 sl: 1.08263,trade,m,6.18.0
+2026-12-03 07:37:39.777,2026-12-03 07:38:15.463,10000583971,,open sell 0.01 lots EURUSD at 1.08236 tp: 0 sl: 1.08263 deviation: 0 one_click: false,trade,m,6.18.0
+2026-12-03 07:37:39.777,2026-12-03 07:38:15.463,10000583971,,user clicks open sell 0.01 lots EURUSD at 1.08236 tp: 0 sl: 1.08263 deviation: 0 one_click: false,user_action,m,6.18.0
+2026-12-03 07:37:23.480,2026-12-03 07:37:59.269,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-03 07:37:23.274,2026-12-03 07:37:59.063,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-03 07:37:23.156,2026-12-03 07:37:58.940,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-03 07:37:23.156,2026-12-03 07:37:58.940,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-03 07:37:23.156,2026-12-03 07:37:58.940,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-03 07:37:23.153,2026-12-03 07:37:58.937,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-03 07:37:22.495,2026-12-03 07:37:57.830,10000583971,,success get account balance 10.14,service,m,6.18.0
+2026-12-03 07:37:22.495,2026-12-03 07:37:57.830,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-03 07:37:22.495,2026-12-03 07:37:57.830,10000583971,,"success get list of positions, positions retrieved: 0",service,m,6.18.0
+2026-12-03 07:37:22.494,2026-12-03 07:37:57.829,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-03 07:37:22.429,2026-12-03 07:37:57.764,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-03 07:37:22.407,2026-12-03 07:37:57.742,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-03 07:37:22.186,2026-12-03 07:37:57.521,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-03 07:37:22.185,2026-12-03 07:37:57.520,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-03 07:37:22.185,2026-12-03 07:37:57.520,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-03 07:37:22.185,2026-12-03 07:37:57.520,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-03 07:37:22.185,2026-12-03 07:37:57.520,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-03 07:37:22.185,2026-12-03 07:37:57.520,10000583971,,request list of orders,service,m,6.18.0
+2026-12-03 07:37:22.185,2026-12-03 07:37:57.520,10000583971,,request list of positions,service,m,6.18.0
+2026-12-03 07:37:22.185,2026-12-03 07:37:57.520,10000583971,,request account balance,service,m,6.18.0
+2026-12-03 07:37:22.184,2026-12-03 07:37:57.519,10000583971,,request account info,service,m,6.18.0
+2026-12-03 07:37:22.182,2026-12-03 07:37:57.517,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-03 07:23:31.139,2026-12-03 07:24:06.846,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-03 07:23:30.975,2026-12-03 07:24:06.682,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-03 07:23:30.932,2026-12-03 07:24:06.639,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-03 07:23:30.179,2026-12-03 07:24:05.881,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-03 07:23:30.179,2026-12-03 07:24:05.881,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-03 07:23:30.179,2026-12-03 07:24:05.881,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-03 07:23:30.179,2026-12-03 07:24:05.881,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-03 07:23:30.117,2026-12-03 07:24:05.232,10000583971,,"success get list of positions, positions retrieved: 0",service,m,6.18.0
+2026-12-03 07:23:29.745,2026-12-03 07:24:04.860,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-03 07:23:29.738,2026-12-03 07:24:04.853,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-03 07:23:29.732,2026-12-03 07:24:04.847,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-03 07:23:29.726,2026-12-03 07:24:04.841,10000583971,,success get account balance 10.14,service,m,6.18.0
+2026-12-03 07:23:29.411,2026-12-03 07:24:04.526,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-03 07:23:29.411,2026-12-03 07:24:04.526,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-03 07:23:29.411,2026-12-03 07:24:04.526,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-03 07:23:29.411,2026-12-03 07:24:04.526,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-03 07:23:29.410,2026-12-03 07:24:04.525,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-03 07:23:29.410,2026-12-03 07:24:04.525,10000583971,,request list of orders,service,m,6.18.0
+2026-12-03 07:23:29.410,2026-12-03 07:24:04.525,10000583971,,request list of positions,service,m,6.18.0
+2026-12-03 07:23:29.410,2026-12-03 07:24:04.525,10000583971,,request account balance,service,m,6.18.0
+2026-12-03 07:23:29.409,2026-12-03 07:24:04.524,10000583971,,request account info,service,m,6.18.0
+2026-12-03 07:23:29.406,2026-12-03 07:24:04.521,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 21:14:45.117,2026-12-02 21:15:20.777,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 21:14:44.937,2026-12-02 21:15:20.597,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 21:14:44.886,2026-12-02 21:15:20.546,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 21:14:44.577,2026-12-02 21:15:20.237,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 21:14:44.577,2026-12-02 21:15:20.237,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 21:14:44.290,2026-12-02 21:15:19.950,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-02 21:14:44.253,2026-12-02 21:15:19.033,10000583971,,success get account balance 10.14,service,m,6.18.0
+2026-12-02 21:14:44.145,2026-12-02 21:15:18.925,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 21:14:43.987,2026-12-02 21:15:18.767,10000583971,,"success get list of positions, positions retrieved: 0",service,m,6.18.0
+2026-12-02 21:14:43.978,2026-12-02 21:15:18.758,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 21:14:43.812,2026-12-02 21:15:18.592,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 21:14:43.790,2026-12-02 21:15:18.570,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 21:14:43.558,2026-12-02 21:15:18.338,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 21:14:43.558,2026-12-02 21:15:18.338,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 21:14:43.557,2026-12-02 21:15:18.337,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 21:14:43.557,2026-12-02 21:15:18.337,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 21:14:43.557,2026-12-02 21:15:18.337,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 21:14:43.557,2026-12-02 21:15:18.337,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 21:14:43.557,2026-12-02 21:15:18.337,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 21:14:43.557,2026-12-02 21:15:18.337,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 21:14:43.556,2026-12-02 21:15:18.336,10000583971,,request account info,service,m,6.18.0
+2026-12-02 21:14:43.554,2026-12-02 21:15:18.334,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 20:58:50.301,2026-12-02 20:59:25.886,10000583971,,upd account info balance 10.14 leverage 1000 trade_enabled true,trade,m,6.18.0
+2026-12-02 20:58:50.263,2026-12-02 20:59:25.848,10000583971,12922179,close event buy 0.01 lots EURUSD at 1.08378 by SL,trade,m,6.18.0
+2026-12-02 20:58:40.681,2026-12-02 20:59:16.273,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 20:58:39.961,2026-12-02 20:59:15.553,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 20:58:39.961,2026-12-02 20:59:15.553,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 20:58:39.961,2026-12-02 20:59:15.553,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 20:58:39.961,2026-12-02 20:59:15.553,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 20:58:39.958,2026-12-02 20:59:15.550,10000583971,,"success get list of positions, positions retrieved: 1 (12922179)",service,m,6.18.0
+2026-12-02 20:58:39.644,2026-12-02 20:59:15.236,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 20:58:39.626,2026-12-02 20:59:15.218,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 20:58:39.582,2026-12-02 20:59:15.174,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-02 20:58:39.578,2026-12-02 20:59:15.212,10000583971,,success get account balance 10.41,service,m,6.18.0
+2026-12-02 20:58:39.473,2026-12-02 20:59:15.107,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 20:58:39.464,2026-12-02 20:59:15.098,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 20:58:39.224,2026-12-02 20:59:14.858,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 20:58:39.224,2026-12-02 20:59:14.858,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 20:58:39.224,2026-12-02 20:59:14.858,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 20:58:39.224,2026-12-02 20:59:14.858,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 20:58:39.223,2026-12-02 20:59:14.857,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 20:58:39.223,2026-12-02 20:59:14.857,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 20:58:39.223,2026-12-02 20:59:14.857,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 20:58:39.223,2026-12-02 20:59:14.857,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 20:58:39.223,2026-12-02 20:59:14.857,10000583971,,request account info,service,m,6.18.0
+2026-12-02 20:58:39.218,2026-12-02 20:59:14.852,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 20:50:18.542,2026-12-02 20:50:54.179,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 20:50:18.536,2026-12-02 20:50:54.173,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-02 20:50:18.279,2026-12-02 20:50:53.916,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 20:50:17.945,2026-12-02 20:50:53.582,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 20:50:17.944,2026-12-02 20:50:53.581,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 20:50:17.936,2026-12-02 20:50:53.573,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 20:50:17.903,2026-12-02 20:50:53.540,10000583971,,success get account balance 10.41,service,m,6.18.0
+2026-12-02 20:50:17.898,2026-12-02 20:50:53.535,10000583971,,"success get list of positions, positions retrieved: 1 (12922179)",service,m,6.18.0
+2026-12-02 20:50:17.731,2026-12-02 20:50:52.799,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 20:50:17.730,2026-12-02 20:50:52.798,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 20:50:17.599,2026-12-02 20:50:52.667,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 20:50:17.599,2026-12-02 20:50:52.667,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 20:50:17.431,2026-12-02 20:50:52.499,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 20:50:17.430,2026-12-02 20:50:52.498,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 20:50:17.430,2026-12-02 20:50:52.498,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 20:50:17.430,2026-12-02 20:50:52.498,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 20:50:17.430,2026-12-02 20:50:52.498,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 20:50:17.429,2026-12-02 20:50:52.497,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 20:50:17.429,2026-12-02 20:50:52.497,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 20:50:17.429,2026-12-02 20:50:52.497,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 20:50:17.428,2026-12-02 20:50:52.496,10000583971,,request account info,service,m,6.18.0
+2026-12-02 20:50:17.424,2026-12-02 20:50:52.492,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 20:45:38.373,2026-12-02 20:46:13.791,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 20:45:37.533,2026-12-02 20:46:13.141,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 20:45:37.533,2026-12-02 20:46:13.141,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 20:45:37.533,2026-12-02 20:46:13.141,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 20:45:37.533,2026-12-02 20:46:13.141,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 20:45:37.528,2026-12-02 20:46:13.136,10000583971,,"success get list of positions, positions retrieved: 1 (12922179)",service,m,6.18.0
+2026-12-02 20:45:37.017,2026-12-02 20:46:12.625,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 20:45:36.916,2026-12-02 20:46:12.524,10000583971,,success get account balance 10.41,service,m,6.18.0
+2026-12-02 20:45:36.896,2026-12-02 20:46:12.504,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 20:45:36.895,2026-12-02 20:46:12.503,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-02 20:45:36.773,2026-12-02 20:46:12.381,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 20:45:36.763,2026-12-02 20:46:12.371,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 20:45:36.294,2026-12-02 20:46:11.902,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 20:45:36.294,2026-12-02 20:46:11.902,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 20:45:36.294,2026-12-02 20:46:11.902,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 20:45:36.293,2026-12-02 20:46:11.901,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 20:45:36.293,2026-12-02 20:46:11.901,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 20:45:36.292,2026-12-02 20:46:11.900,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 20:45:36.292,2026-12-02 20:46:11.900,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 20:45:36.292,2026-12-02 20:46:11.900,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 20:45:36.291,2026-12-02 20:46:11.899,10000583971,,request account info,service,m,6.18.0
+2026-12-02 20:45:36.284,2026-12-02 20:46:11.892,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 20:44:10.338,2026-12-02 20:44:45.913,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 20:44:10.338,2026-12-02 20:44:45.913,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 20:44:10.337,2026-12-02 20:44:45.912,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 20:44:09.993,2026-12-02 20:44:45.568,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 20:44:09.984,2026-12-02 20:44:45.559,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 20:44:09.711,2026-12-02 20:44:45.286,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 20:44:09.711,2026-12-02 20:44:45.286,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 20:44:09.681,2026-12-02 20:44:45.256,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 20:44:09.616,2026-12-02 20:44:45.138,10000583971,,"success get list of positions, positions retrieved: 1 (12922179)",service,m,6.18.0
+2026-12-02 20:44:09.612,2026-12-02 20:44:45.134,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-02 20:44:09.610,2026-12-02 20:44:45.132,10000583971,,success get account balance 10.41,service,m,6.18.0
+2026-12-02 20:44:09.607,2026-12-02 20:44:45.129,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 20:44:09.338,2026-12-02 20:44:44.860,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 20:44:09.337,2026-12-02 20:44:44.859,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 20:44:09.337,2026-12-02 20:44:44.859,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 20:44:09.337,2026-12-02 20:44:44.859,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 20:44:09.336,2026-12-02 20:44:44.858,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 20:44:09.335,2026-12-02 20:44:44.857,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 20:44:09.335,2026-12-02 20:44:44.857,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 20:44:09.335,2026-12-02 20:44:44.857,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 20:44:09.334,2026-12-02 20:44:44.856,10000583971,,request account info,service,m,6.18.0
+2026-12-02 20:44:09.325,2026-12-02 20:44:44.847,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 20:41:47.323,2026-12-02 20:42:22.800,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 20:41:46.686,2026-12-02 20:42:22.207,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 20:41:46.686,2026-12-02 20:42:22.207,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 20:41:46.686,2026-12-02 20:42:22.207,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 20:41:46.685,2026-12-02 20:42:22.206,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 20:41:46.266,2026-12-02 20:42:21.787,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 20:41:46.209,2026-12-02 20:42:21.730,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-02 20:41:46.208,2026-12-02 20:42:21.729,10000583971,,success get account balance 10.41,service,m,6.18.0
+2026-12-02 20:41:46.115,2026-12-02 20:42:21.733,10000583971,,"success get list of positions, positions retrieved: 1 (12922179)",service,m,6.18.0
+2026-12-02 20:41:46.113,2026-12-02 20:42:21.731,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 20:41:46.059,2026-12-02 20:42:21.677,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 20:41:46.050,2026-12-02 20:42:21.668,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 20:41:45.768,2026-12-02 20:42:21.386,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 20:41:45.768,2026-12-02 20:42:21.386,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 20:41:45.767,2026-12-02 20:42:21.385,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 20:41:45.767,2026-12-02 20:42:21.385,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 20:41:45.767,2026-12-02 20:42:21.385,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 20:41:45.766,2026-12-02 20:42:21.384,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 20:41:45.766,2026-12-02 20:42:21.384,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 20:41:45.765,2026-12-02 20:42:21.383,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 20:41:45.765,2026-12-02 20:42:21.383,10000583971,,request account info,service,m,6.18.0
+2026-12-02 20:41:45.756,2026-12-02 20:42:21.374,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 20:40:18.328,2026-12-02 20:40:53.927,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 20:40:18.328,2026-12-02 20:40:53.927,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 20:40:18.327,2026-12-02 20:40:53.926,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 20:40:18.312,2026-12-02 20:40:53.911,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 20:40:17.383,2026-12-02 20:40:52.960,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-02 20:40:17.323,2026-12-02 20:40:52.900,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 20:40:17.143,2026-12-02 20:40:52.720,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 20:40:17.097,2026-12-02 20:40:52.657,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 20:40:17.093,2026-12-02 20:40:52.653,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 20:40:17.074,2026-12-02 20:40:52.634,10000583971,,success get account balance 10.41,service,m,6.18.0
+2026-12-02 20:40:17.033,2026-12-02 20:40:52.593,10000583971,,"success get list of positions, positions retrieved: 1 (12922179)",service,m,6.18.0
+2026-12-02 20:40:17.023,2026-12-02 20:40:52.583,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 20:40:16.768,2026-12-02 20:40:52.328,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 20:40:16.768,2026-12-02 20:40:52.328,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 20:40:16.768,2026-12-02 20:40:52.328,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 20:40:16.768,2026-12-02 20:40:52.328,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 20:40:16.767,2026-12-02 20:40:52.327,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 20:40:16.767,2026-12-02 20:40:52.327,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 20:40:16.766,2026-12-02 20:40:52.326,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 20:40:16.766,2026-12-02 20:40:52.326,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 20:40:16.766,2026-12-02 20:40:52.326,10000583971,,request account info,service,m,6.18.0
+2026-12-02 20:40:16.758,2026-12-02 20:40:52.318,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 20:36:44.671,2026-12-02 20:37:20.232,10000583971,,upd account info balance 10.41 leverage 1000 trade_enabled true,trade,m,6.18.0
+2026-12-02 20:36:44.670,2026-12-02 20:37:20.231,10000583971,28409895,delete order event #28409895 buy 0.01 lots EURUSD at 1.08405 tp: 1.08608 sl: 1.08378,trade,m,6.18.0
+2026-12-02 20:36:44.649,2026-12-02 20:37:20.210,10000583971,12922179,open event #12922179 buy 0.01 lots EURUSD at 1.08397 tp: 1.08608 sl: 1.08378,trade,m,6.18.0
+2026-12-02 20:36:44.637,2026-12-02 20:37:20.198,10000583971,12922179,success open buy 0.01 lots EURUSD at 1.08405 tp: 1.08608 sl: 1.08378 deviation: 0,trade,m,6.18.0
+2026-12-02 20:36:44.393,2026-12-02 20:37:19.953,10000583971,,open buy 0.01 lots EURUSD at 1.08405 tp: 1.08608 sl: 1.08378 deviation: 0 one_click: false,trade,m,6.18.0
+2026-12-02 20:36:44.393,2026-12-02 20:37:19.953,10000583971,,user clicks open buy 0.01 lots EURUSD at 1.08405 tp: 1.08608 sl: 1.08378 deviation: 0 one_click: false,user_action,m,6.18.0
+2026-12-02 20:35:26.245,2026-12-02 20:36:01.870,10000583971,,upd account info balance 10.41 leverage 1000 trade_enabled true,trade,m,6.18.0
+2026-12-02 20:35:26.182,2026-12-02 20:36:01.807,10000583971,12921883,close event buy 0.01 lots EURUSD at 1.08388 by TP,trade,m,6.18.0
+2026-12-02 20:30:30.337,2026-12-02 20:31:05.930,10000583971,,upd account info balance 10.42 leverage 1000 trade_enabled true,trade,m,6.18.0
+2026-12-02 20:30:30.336,2026-12-02 20:31:05.929,10000583971,28409202,delete order event #28409202 buy 0.01 lots EURUSD at 1.08389 tp: 1.08388 sl: 1.08368,trade,m,6.18.0
+2026-12-02 20:30:30.288,2026-12-02 20:31:05.881,10000583971,12921883,open event #12921883 buy 0.01 lots EURUSD at 1.08381 tp: 1.08388 sl: 1.08368,trade,m,6.18.0
+2026-12-02 20:30:30.255,2026-12-02 20:31:05.848,10000583971,12921883,success open buy 0.01 lots EURUSD at 1.0839 tp: 1.08388 sl: 1.08368 deviation: 0,trade,m,6.18.0
+2026-12-02 20:30:30.022,2026-12-02 20:31:05.615,10000583971,,open buy 0.01 lots EURUSD at 1.0839 tp: 1.08388 sl: 1.08368 deviation: 0 one_click: false,trade,m,6.18.0
+2026-12-02 20:30:30.018,2026-12-02 20:31:05.611,10000583971,,user clicks open buy 0.01 lots EURUSD at 1.0839 tp: 1.08388 sl: 1.08368 deviation: 0 one_click: false,user_action,m,6.18.0
+2026-12-02 20:27:29.173,2026-12-02 20:28:04.797,10000583971,,"success ticks subscription BTCUSD, XAUUSD, XAGUSD, ETHUSD, USOIL, USDJPY, USTEC",service,m,6.18.0
+2026-12-02 20:27:28.990,2026-12-02 20:28:04.614,10000583971,,"subscribe ticks updates BTCUSD, XAUUSD, XAGUSD, ETHUSD, USOIL, USDJPY, USTEC",service,m,6.18.0
+2026-12-02 20:25:25.093,2026-12-02 20:26:00.686,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 20:25:24.867,2026-12-02 20:26:00.460,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 20:25:24.809,2026-12-02 20:26:00.402,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 20:25:23.653,2026-12-02 20:25:59.225,10000583971,,"success get list of positions, positions retrieved: 0",service,m,6.18.0
+2026-12-02 20:25:23.609,2026-12-02 20:25:59.181,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-02 20:25:23.607,2026-12-02 20:25:59.179,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 20:25:23.606,2026-12-02 20:25:59.178,10000583971,,success get account balance 10.42,service,m,6.18.0
+2026-12-02 20:25:23.465,2026-12-02 20:25:59.037,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 20:25:23.465,2026-12-02 20:25:59.037,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 20:25:23.465,2026-12-02 20:25:59.037,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 20:25:23.465,2026-12-02 20:25:59.037,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 20:25:23.176,2026-12-02 20:25:57.877,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 20:25:22.933,2026-12-02 20:25:57.634,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 20:25:22.933,2026-12-02 20:25:57.634,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 20:25:22.933,2026-12-02 20:25:57.634,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 20:25:22.933,2026-12-02 20:25:57.634,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 20:25:22.933,2026-12-02 20:25:57.634,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 20:25:22.932,2026-12-02 20:25:57.633,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 20:25:22.932,2026-12-02 20:25:57.633,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 20:25:22.932,2026-12-02 20:25:57.633,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 20:25:22.932,2026-12-02 20:25:57.633,10000583971,,request account info,service,m,6.18.0
+2026-12-02 20:25:22.929,2026-12-02 20:25:57.630,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 18:03:38.640,2026-12-02 18:04:14.128,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 18:03:38.466,2026-12-02 18:04:13.955,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 18:03:38.374,2026-12-02 18:04:13.863,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 18:03:37.334,2026-12-02 18:04:12.822,10000583971,,"success get list of positions, positions retrieved: 0",service,m,6.18.0
+2026-12-02 18:03:37.144,2026-12-02 18:04:11.729,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 18:03:37.093,2026-12-02 18:04:11.678,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 18:03:37.093,2026-12-02 18:04:11.678,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 18:03:37.093,2026-12-02 18:04:11.678,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 18:03:37.093,2026-12-02 18:04:11.678,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 18:03:37.072,2026-12-02 18:04:11.657,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-02 18:03:37.034,2026-12-02 18:04:11.619,10000583971,,success get account balance 10.42,service,m,6.18.0
+2026-12-02 18:03:36.812,2026-12-02 18:04:11.397,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 18:03:36.335,2026-12-02 18:04:10.920,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 18:03:36.335,2026-12-02 18:04:10.920,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 18:03:36.335,2026-12-02 18:04:10.920,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 18:03:36.335,2026-12-02 18:04:10.920,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 18:03:36.335,2026-12-02 18:04:10.920,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 18:03:36.335,2026-12-02 18:04:10.920,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 18:03:36.335,2026-12-02 18:04:10.920,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 18:03:36.334,2026-12-02 18:04:10.919,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 18:03:36.334,2026-12-02 18:04:10.919,10000583971,,request account info,service,m,6.18.0
+2026-12-02 18:03:36.330,2026-12-02 18:04:10.915,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 17:55:38.407,2026-12-02 17:56:13.944,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 17:55:38.407,2026-12-02 17:56:13.944,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 17:55:38.407,2026-12-02 17:56:13.944,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 17:55:38.407,2026-12-02 17:56:13.944,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 17:55:38.384,2026-12-02 17:56:13.921,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 17:55:37.586,2026-12-02 17:56:13.123,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 17:55:37.420,2026-12-02 17:56:12.952,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 17:55:37.418,2026-12-02 17:56:12.950,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 17:55:37.413,2026-12-02 17:56:12.945,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-02 17:55:37.382,2026-12-02 17:56:12.914,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 17:55:37.367,2026-12-02 17:56:12.837,10000583971,,"success get list of positions, positions retrieved: 0",service,m,6.18.0
+2026-12-02 17:55:37.352,2026-12-02 17:56:12.822,10000583971,,success get account balance 10.42,service,m,6.18.0
+2026-12-02 17:55:37.150,2026-12-02 17:56:12.620,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 17:55:37.150,2026-12-02 17:56:12.620,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 17:55:37.150,2026-12-02 17:56:12.620,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 17:55:37.150,2026-12-02 17:56:12.620,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 17:55:37.149,2026-12-02 17:56:12.619,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 17:55:37.149,2026-12-02 17:56:12.619,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 17:55:37.149,2026-12-02 17:56:12.619,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 17:55:37.149,2026-12-02 17:56:12.619,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 17:55:37.149,2026-12-02 17:56:12.619,10000583971,,request account info,service,m,6.18.0
+2026-12-02 17:55:37.146,2026-12-02 17:56:12.616,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 17:51:30.764,2026-12-02 17:52:06.239,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 17:51:30.600,2026-12-02 17:52:06.075,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 17:51:30.554,2026-12-02 17:52:06.031,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 17:51:29.776,2026-12-02 17:52:05.253,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 17:51:29.776,2026-12-02 17:52:05.253,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 17:51:29.776,2026-12-02 17:52:05.253,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 17:51:29.776,2026-12-02 17:52:05.253,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 17:51:29.405,2026-12-02 17:52:04.703,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 17:51:29.404,2026-12-02 17:52:04.702,10000583971,,"success get list of positions, positions retrieved: 0",service,m,6.18.0
+2026-12-02 17:51:29.403,2026-12-02 17:52:04.701,10000583971,,success get account info leverage 1000 trade_enabled true,service,m,6.18.0
+2026-12-02 17:51:29.403,2026-12-02 17:52:04.701,10000583971,,success get account balance 10.42,service,m,6.18.0
+2026-12-02 17:51:29.327,2026-12-02 17:52:04.625,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 17:51:29.080,2026-12-02 17:52:04.378,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 17:51:29.080,2026-12-02 17:52:04.378,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 17:51:29.080,2026-12-02 17:52:04.378,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 17:51:29.080,2026-12-02 17:52:04.378,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 17:51:29.079,2026-12-02 17:52:04.377,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 17:51:29.079,2026-12-02 17:52:04.377,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 17:51:29.079,2026-12-02 17:52:04.377,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 17:51:29.079,2026-12-02 17:52:04.377,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 17:51:29.079,2026-12-02 17:52:04.377,10000583971,,request account info,service,m,6.18.0
+2026-12-02 17:51:29.076,2026-12-02 17:52:04.374,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 17:40:25.574,2026-12-02 17:41:01.040,10000583971,,"success ticks subscription BTCUSD, XAUUSD, XAGUSD, ETHUSD, USOIL, USDJPY, USTEC",service,m,6.18.0
+2026-12-02 17:40:25.401,2026-12-02 17:41:00.866,10000583971,,"subscribe ticks updates BTCUSD, XAUUSD, XAGUSD, ETHUSD, USOIL, USDJPY, USTEC",service,m,6.18.0
+2026-12-02 17:39:57.347,2026-12-02 17:40:32.841,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 17:39:56.497,2026-12-02 17:40:31.980,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 17:39:56.496,2026-12-02 17:40:31.979,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 17:39:56.496,2026-12-02 17:40:31.979,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 17:39:56.496,2026-12-02 17:40:31.979,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 17:39:56.496,2026-12-02 17:40:31.979,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 17:39:56.201,2026-12-02 17:40:31.684,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 17:39:56.154,2026-12-02 17:40:31.555,10000583971,,success get account info leverage 2000 trade_enabled true,service,m,6.18.0
+2026-12-02 17:39:56.146,2026-12-02 17:40:31.547,10000583971,,success get account balance 10.42,service,m,6.18.0
+2026-12-02 17:39:56.145,2026-12-02 17:40:31.546,10000583971,,"success get list of positions, positions retrieved: 0",service,m,6.18.0
+2026-12-02 17:39:56.056,2026-12-02 17:40:31.457,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 17:39:56.048,2026-12-02 17:40:31.449,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 17:39:55.822,2026-12-02 17:40:31.223,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 17:39:55.822,2026-12-02 17:40:31.223,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 17:39:55.822,2026-12-02 17:40:31.223,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 17:39:55.822,2026-12-02 17:40:31.223,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 17:39:55.822,2026-12-02 17:40:31.223,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 17:39:55.821,2026-12-02 17:40:31.222,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 17:39:55.821,2026-12-02 17:40:31.222,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 17:39:55.821,2026-12-02 17:40:31.222,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 17:39:55.821,2026-12-02 17:40:31.222,10000583971,,request account info,service,m,6.18.0
+2026-12-02 17:39:55.815,2026-12-02 17:40:31.216,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 17:37:55.517,2026-12-02 17:38:30.947,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 17:37:55.302,2026-12-02 17:38:30.732,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 17:37:55.256,2026-12-02 17:38:30.686,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 17:37:54.450,2026-12-02 17:38:29.870,10000583971,,"success get list of positions, positions retrieved: 0",service,m,6.18.0
+2026-12-02 17:37:54.232,2026-12-02 17:38:29.652,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 17:37:54.232,2026-12-02 17:38:29.652,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 17:37:54.232,2026-12-02 17:38:29.652,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 17:37:54.232,2026-12-02 17:38:29.652,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 17:37:54.149,2026-12-02 17:38:28.759,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 17:37:54.149,2026-12-02 17:38:28.759,10000583971,,success get account info leverage 2000 trade_enabled true,service,m,6.18.0
+2026-12-02 17:37:54.148,2026-12-02 17:38:28.758,10000583971,,success get account balance 10.42,service,m,6.18.0
+2026-12-02 17:37:54.030,2026-12-02 17:38:28.640,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 17:37:53.791,2026-12-02 17:38:28.401,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 17:37:53.791,2026-12-02 17:38:28.401,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 17:37:53.791,2026-12-02 17:38:28.401,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 17:37:53.791,2026-12-02 17:38:28.401,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 17:37:53.790,2026-12-02 17:38:28.400,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 17:37:53.790,2026-12-02 17:38:28.400,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 17:37:53.790,2026-12-02 17:38:28.400,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 17:37:53.790,2026-12-02 17:38:28.400,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 17:37:53.789,2026-12-02 17:38:28.399,10000583971,,request account info,service,m,6.18.0
+2026-12-02 17:37:53.786,2026-12-02 17:38:28.396,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 17:29:11.414,2026-12-02 17:29:46.904,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 17:29:11.183,2026-12-02 17:29:46.673,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 17:29:11.139,2026-12-02 17:29:46.629,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 17:29:10.462,2026-12-02 17:29:45.836,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 17:29:10.357,2026-12-02 17:29:45.731,10000583971,,success get account info leverage 2000 trade_enabled true,service,m,6.18.0
+2026-12-02 17:29:10.310,2026-12-02 17:29:45.684,10000583971,,success get account balance 10.42,service,m,6.18.0
+2026-12-02 17:29:10.183,2026-12-02 17:29:45.557,10000583971,,"success get list of positions, positions retrieved: 0",service,m,6.18.0
+2026-12-02 17:29:10.149,2026-12-02 17:29:45.523,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 17:29:10.149,2026-12-02 17:29:45.523,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 17:29:10.149,2026-12-02 17:29:45.523,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 17:29:10.149,2026-12-02 17:29:45.523,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 17:29:09.660,2026-12-02 17:29:45.034,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 17:29:09.433,2026-12-02 17:29:44.807,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 17:29:09.433,2026-12-02 17:29:44.807,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 17:29:09.433,2026-12-02 17:29:44.807,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 17:29:09.433,2026-12-02 17:29:44.807,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 17:29:09.432,2026-12-02 17:29:44.806,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 17:29:09.432,2026-12-02 17:29:44.806,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 17:29:09.432,2026-12-02 17:29:44.806,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 17:29:09.432,2026-12-02 17:29:44.806,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 17:29:09.431,2026-12-02 17:29:44.805,10000583971,,request account info,service,m,6.18.0
+2026-12-02 17:29:09.428,2026-12-02 17:29:44.802,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
+2026-12-02 17:11:58.697,2026-12-02 17:12:34.137,10000583971,,"success ticks subscription BTCUSD, XAGUSD, ETHUSD, USOIL, USDJPY, USTEC",service,m,6.18.0
+2026-12-02 17:11:58.488,2026-12-02 17:12:33.930,10000583971,,"subscribe ticks updates BTCUSD, XAGUSD, ETHUSD, USOIL, USDJPY, USTEC",service,m,6.18.0
+2026-12-02 17:07:14.822,2026-12-02 17:07:50.251,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 17:07:14.660,2026-12-02 17:07:50.089,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 17:07:14.319,2026-12-02 17:07:49.749,10000583971,,success ticks subscription EURUSD,service,m,6.18.0
+2026-12-02 17:07:14.142,2026-12-02 17:07:49.572,10000583971,,subscribe ticks updates EURUSD,service,m,6.18.0
+2026-12-02 17:07:08.900,2026-12-02 17:07:44.331,10000583971,,"success ticks subscription BTCUSD, XAGUSD, ETHUSD, USOIL, USDJPY, EURUSD, USTEC",service,m,6.18.0
+2026-12-02 17:07:08.696,2026-12-02 17:07:44.127,10000583971,,"subscribe ticks updates BTCUSD, XAGUSD, ETHUSD, USOIL, USDJPY, EURUSD, USTEC",service,m,6.18.0
+2026-12-02 17:06:53.326,2026-12-02 17:07:28.756,10000583971,,"success ticks subscription BTCUSD, XAGUSD, ETHUSD, USOIL, USDJPY, EURUSD, USTEC",service,m,6.18.0
+2026-12-02 17:06:53.155,2026-12-02 17:07:28.585,10000583971,,"subscribe ticks updates BTCUSD, XAGUSD, ETHUSD, USOIL, USDJPY, EURUSD, USTEC",service,m,6.18.0
+2026-12-02 17:05:47.609,2026-12-02 17:06:22.960,10000583971,,"success ticks subscription XAUUSD247, XAUUSD",service,m,6.18.0
+2026-12-02 17:05:47.415,2026-12-02 17:06:22.766,10000583971,,"subscribe ticks updates XAUUSD247, XAUUSD",service,m,6.18.0
+2026-12-02 17:05:47.366,2026-12-02 17:06:22.717,10000583971,,success get list of instruments,service,m,6.18.0
+2026-12-02 17:05:46.558,2026-12-02 17:06:21.909,10000583971,,success subscribe instruments events,trade,m,6.18.0
+2026-12-02 17:05:46.558,2026-12-02 17:06:21.909,10000583971,,success subscribe accounts events,trade,m,6.18.0
+2026-12-02 17:05:46.557,2026-12-02 17:06:21.908,10000583971,,success subscribe orders events,trade,m,6.18.0
+2026-12-02 17:05:46.557,2026-12-02 17:06:21.908,10000583971,,success subscribe positions events,trade,m,6.18.0
+2026-12-02 17:05:46.350,2026-12-02 17:06:21.156,10000583971,,"success get list of orders, orders retrieved: 0",service,m,6.18.0
+2026-12-02 17:05:46.290,2026-12-02 17:06:21.096,10000583971,,"success get list of positions, positions retrieved: 0",service,m,6.18.0
+2026-12-02 17:05:46.289,2026-12-02 17:06:21.095,10000583971,,success get account info leverage 2000 trade_enabled true,service,m,6.18.0
+2026-12-02 17:05:46.287,2026-12-02 17:06:21.093,10000583971,,success get account balance 10.42,service,m,6.18.0
+2026-12-02 17:05:46.098,2026-12-02 17:06:20.904,10000583971,,[RetailQuotes]: success websocket connection,debug,m,6.18.0
+2026-12-02 17:05:45.851,2026-12-02 17:06:20.657,10000583971,,subscribe instruments events,service,m,6.18.0
+2026-12-02 17:05:45.851,2026-12-02 17:06:20.657,10000583971,,subscribe accounts events,service,m,6.18.0
+2026-12-02 17:05:45.851,2026-12-02 17:06:20.657,10000583971,,subscribe orders events,service,m,6.18.0
+2026-12-02 17:05:45.851,2026-12-02 17:06:20.657,10000583971,,subscribe positions events,service,m,6.18.0
+2026-12-02 17:05:45.851,2026-12-02 17:06:20.657,10000583971,,request list of instruments,service,m,6.18.0
+2026-12-02 17:05:45.851,2026-12-02 17:06:20.657,10000583971,,request list of orders,service,m,6.18.0
+2026-12-02 17:05:45.851,2026-12-02 17:06:20.657,10000583971,,request list of positions,service,m,6.18.0
+2026-12-02 17:05:45.851,2026-12-02 17:06:20.657,10000583971,,request account balance,service,m,6.18.0
+2026-12-02 17:05:45.851,2026-12-02 17:06:20.657,10000583971,,request account info,service,m,6.18.0
+2026-12-02 17:05:45.849,2026-12-02 17:06:20.655,10000583971,,[RetailEvents]: success websocket connection,debug,m,6.18.0
